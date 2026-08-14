@@ -1,0 +1,4 @@
+interface:
+  display_name: "OPC Tax Skill"
+  short_description: "无需指定财务软件，自动建账、校验税表、生成草稿并归档回执"
+  default_prompt: "使用 $opc-tax-skill 为本期建立可追溯账簿，生成校验报告和申报前复核包。"

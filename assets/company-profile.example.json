@@ -1,0 +1,25 @@
+{
+  "entities": [
+    {
+      "entity_id": "company-a",
+      "legal_name": "示例科技有限公司",
+      "credit_code_last4": "0000",
+      "province": "待填写",
+      "city": "待填写",
+      "registration_type": "one_person_llc",
+      "vat_taxpayer_type": "small_scale",
+      "vat_filing_frequency": "quarterly",
+      "cit_collection_method": "audit_a",
+      "accounting_standard": "small_business_accounting_standard",
+      "accounting_source": "internal_ledger",
+      "external_ledger_id": null,
+      "enabled_local_filings": [
+        "financial_statements",
+        "vat_and_surcharges",
+        "corporate_income_tax",
+        "payroll_individual_income_tax",
+        "stamp_duty"
+      ]
+    }
+  ]
+}

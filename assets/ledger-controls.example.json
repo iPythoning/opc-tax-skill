@@ -1,0 +1,32 @@
+{
+  "entity_id": "company-a",
+  "batch_id": "company-a-2026Q2-v1",
+  "accounting_standard": "small_business_accounting_standard",
+  "new_entity": false,
+  "incorporation_date": "2024-06-01",
+  "tax_year_start": "2026-01-01",
+  "period_end": "2026-06-30",
+  "source_documents_verified": true,
+  "zero_activity_confirmed": false,
+  "source_document_ids": [
+    "bank-20260115-001",
+    "invoice-out-001",
+    "invoice-in-001",
+    "bank-20260220-001",
+    "invoice-expense-001",
+    "bank-20260310-001"
+  ],
+  "close_checks": {
+    "bank_reconciled": true,
+    "invoices_reconciled": true,
+    "payroll_reconciled": true,
+    "contracts_reviewed": true,
+    "shareholder_transactions_reviewed": true,
+    "fixed_assets_and_depreciation_reviewed": true,
+    "taxes_accrued": true,
+    "cutoff_reviewed": true
+  },
+  "bookkeeping_approved": true,
+  "approved_by": "财务负责人（示例）",
+  "approved_at": "2026-07-05T10:00:00+08:00"
+}

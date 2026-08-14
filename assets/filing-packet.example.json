@@ -1,0 +1,101 @@
+{
+  "entity": {
+    "entity_id": "company-a",
+    "legal_name": "示例科技有限公司",
+    "credit_code_last4": "0000",
+    "province": "北京",
+    "city": "北京",
+    "registration_type": "one_person_llc",
+    "vat_taxpayer_type": "small_scale",
+    "cit_collection_method": "audit_a",
+    "accounting_source": "internal_ledger",
+    "restricted_or_prohibited_industry": false
+  },
+  "period": {
+    "year": 2026,
+    "quarter": 2,
+    "start": "2026-01-01",
+    "end": "2026-06-30"
+  },
+  "financials_ytd": {
+    "revenue": 200000.0,
+    "cost": 80000.0,
+    "taxes_and_surcharges": 500.0,
+    "selling_expense": 3000.0,
+    "administrative_expense": 40000.0,
+    "rd_expense": 0.0,
+    "finance_expense": 1200.0,
+    "other_income": 0.0,
+    "investment_income": 0.0,
+    "net_hedging_income": 0.0,
+    "fair_value_change": 0.0,
+    "credit_impairment": 0.0,
+    "asset_impairment": 0.0,
+    "asset_disposal_income": 0.0,
+    "non_operating_income": 0.0,
+    "non_operating_expense": 0.0,
+    "total_profit": 75300.0
+  },
+  "quarter_history": [
+    {
+      "quarter": 1,
+      "headcount_begin": 1,
+      "headcount_end": 2,
+      "assets_begin_wan": 1.0,
+      "assets_end_wan": 8.0
+    },
+    {
+      "quarter": 2,
+      "headcount_begin": 2,
+      "headcount_end": 2,
+      "assets_begin_wan": 8.0,
+      "assets_end_wan": 12.0
+    }
+  ],
+  "payroll_ytd": {
+    "booked": 36000.0,
+    "actually_paid": 36000.0,
+    "bank_disbursed": 36000.0,
+    "withholding_client_income": 36000.0
+  },
+  "vat_current_quarter": {
+    "invoice_sales_ex_tax": 100000.0,
+    "uninvoiced_sales_ex_tax": 0.0,
+    "declared_sales_ex_tax": 100000.0,
+    "reduced_1pct_sales_ex_tax": 100000.0,
+    "standard_or_other_rate_sales_ex_tax": 0.0,
+    "exempt_sales_ex_tax": 0.0,
+    "real_estate_or_land_sales_ex_tax": 0.0,
+    "special_invoice_sales_ex_tax": 0.0
+  },
+  "vat_ytd": {
+    "invoice_sales_ex_tax": 200000.0,
+    "uninvoiced_sales_ex_tax": 0.0,
+    "declared_sales_ex_tax": 200000.0
+  },
+  "vat_detail_verified": false,
+  "cit_ytd": {
+    "specific_business_taxable_income": 0.0,
+    "non_taxable_income": 0.0,
+    "accelerated_depreciation_reduction": 0.0,
+    "tax_exempt_income_and_extra_deduction": 0.0,
+    "income_reduction": 0.0,
+    "prior_year_loss_used": 0.0,
+    "actual_profit": 75300.0,
+    "taxable_income_for_small_profit_test": 75300.0
+  },
+  "tax_history": {
+    "cit_prepaid_ytd": 0.0
+  },
+  "evidence": {
+    "balance_sheet": "06-账簿与财务报表/资产负债表.pdf",
+    "income_statement": "06-账簿与财务报表/利润表.pdf",
+    "trial_balance": "06-账簿与财务报表/科目余额表.csv",
+    "journal": "06-账簿与财务报表/序时账.csv",
+    "ledger_build_output": "06-账簿与财务报表/build-financials.json",
+    "payroll_register": "04-工资社保/工资表.xlsx",
+    "bank_statement": "03-银行与支付流水/银行流水.pdf",
+    "invoice_register": "01-销项发票/销项台账.xlsx"
+  },
+  "evidence_verified": false
+}

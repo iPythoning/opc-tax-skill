@@ -1,0 +1,3 @@
+entity_id,batch_id,account_code,debit_opening,credit_opening
+company-a,company-a-2026Q2-v1,1002,10000.00,0.00
+company-a,company-a-2026Q2-v1,4001,0.00,10000.00

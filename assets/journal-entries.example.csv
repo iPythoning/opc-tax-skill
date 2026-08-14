@@ -1,0 +1,8 @@
+entity_id,batch_id,voucher_line_id,voucher_id,date,source_document_id,account_code,debit,credit,description,entry_type,approved
+company-a,company-a-2026Q2-v1,V001-01,V001,2026-01-15,bank-20260115-001,1002,10600.00,0.00,收到含税销售款,normal,true
+company-a,company-a-2026Q2-v1,V001-02,V001,2026-01-15,invoice-out-001,5001,0.00,10000.00,确认营业收入,normal,true
+company-a,company-a-2026Q2-v1,V001-03,V001,2026-01-15,invoice-out-001,2221,0.00,600.00,确认销项税额,normal,true
+company-a,company-a-2026Q2-v1,V002-01,V002,2026-02-20,invoice-in-001,5401,5000.00,0.00,结转营业成本,normal,true
+company-a,company-a-2026Q2-v1,V002-02,V002,2026-02-20,bank-20260220-001,1002,0.00,5000.00,支付采购款,normal,true
+company-a,company-a-2026Q2-v1,V003-01,V003,2026-03-10,invoice-expense-001,5602,1000.00,0.00,确认管理费用,normal,true
+company-a,company-a-2026Q2-v1,V003-02,V003,2026-03-10,bank-20260310-001,1002,0.00,1000.00,支付费用,normal,true
