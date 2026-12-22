@@ -69,4 +69,4 @@ python3 scripts/validate_packet.py path/to/filing-packet.json
 
 ## License
 
-[MIT](LICENSE)
+MIT with an additional No-Claude restriction. See [LICENSE](LICENSE). Versions published before this change remain available under the MIT License.
